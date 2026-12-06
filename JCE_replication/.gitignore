@@ -1,0 +1,7 @@
+# Large or re-downloadable data (see README)
+data/rfsd/
+data/derived/
+# KSE snapshot: not redistributed until KSE Institute confirms terms of use (see README)
+data/kse/
+*.parquet
+__pycache__/

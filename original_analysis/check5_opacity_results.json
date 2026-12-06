@@ -1,0 +1,14 @@
+{
+  "total_treated_2021": 1982,
+  "went_dark": 442,
+  "dark_rate": 0.22300706357214933,
+  "log_assets_coef": 0.020555205493035997,
+  "log_assets_pval": 1.7725522924804068e-11,
+  "full_model_r2": 0.05986264319382628,
+  "model_vars": [
+    "log_assets",
+    "roa",
+    "leverage",
+    "n_western_lists"
+  ]
+}

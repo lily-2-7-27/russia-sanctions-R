@@ -1,0 +1,15 @@
+{
+  "available_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "n_pre": 4,
+  "n_post": 3,
+  "has_nonfilers": true,
+  "total_obs": 25409859
+}

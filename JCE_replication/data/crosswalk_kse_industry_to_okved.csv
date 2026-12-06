@@ -1,0 +1,53 @@
+kse_industry,okved_primary,okved_secondary,weight_primary,note
+Electronics,G,C,0.7,Mostly import/distribution subsidiaries (Samsung/LG/Bosch also had plants)
+Finance & Payments,K,,1.0,
+"Energy, Oil & Gas",B,C,0.6,Upstream JVs (B) and refining/lubricants (C)
+Consumer Goods & Clothing,G,C,0.8,Retail chains and distributors dominate
+Industrial Equipment,C,G,0.6,Plants plus sales/service offices
+IT,J,,1.0,
+Pharma & Healthcare,C,G,0.5,Local plants and pharma distribution; clinics are Q but small
+Automotive,C,G,0.6,Assembly plants (VW Kaluga etc.) and dealer/import arms
+Defense,C,,1.0,Few with Russian operations; low revenue
+Food & Beverages,C,G,0.7,Local production plants
+Manufacturing,C,,1.0,
+Logistics & Transport,H,,1.0,
+Construction & Architecture,F,M,0.8,
+Chemical Industry,C,,1.0,
+FMCG,C,G,0.6,P&G/Unilever-type plants plus distribution
+Marine Transportation,H,,1.0,
+Online Services,J,,1.0,
+Metals & Mining,B,C,0.5,Mining (B) and metallurgy (C)
+Sport,G,R,0.7,Mostly sportswear/equipment retail
+Consulting & Law,M,,1.0,
+Air Transportation,H,,1.0,
+Engineering,M,C,0.6,
+Agriculture,A,C,0.6,Seeds/agro inputs partly classified as C
+Technology,J,C,0.6,
+Insurance,K,,1.0,
+Telecom,J,,1.0,
+Conglomerate,C,G,0.5,Heterogeneous; consider excluding in robustness
+Alcohol & Tobacco,C,G,0.8,Breweries and tobacco factories
+Hospitality & Real Estate,I,L,0.5,
+Gaming,J,,1.0,Video games / software
+Services,N,S,0.7,
+Media,J,,1.0,
+Aerospace,C,,1.0,
+Association & NGO,S,,1.0,Little revenue; consider excluding
+Luxury,G,,1.0,
+Aircraft Industry,C,,1.0,
+Fashion & Leisure,G,,1.0,
+Tourism & Travel,N,I,0.7,Travel agencies are N79
+Events & Education,P,N,0.5,
+Advertising & PR,M,,1.0,
+Public Catering,I,,1.0,
+Entertainment,R,,1.0,
+Films,J,R,0.7,Film distribution is J59
+Packaging,C,,1.0,
+Leasing & Rental,N,K,0.5,
+Online Trading,G,,1.0,
+Analytics,M,J,0.7,
+Culture & Art,R,,1.0,
+Certification,M,,1.0,
+Utilities & Communal Services,D,E,0.7,
+Security & Protection,N,,1.0,
+Recruitment,N,,1.0,

@@ -1,0 +1,11 @@
+Variable,Treated Mean,Treated SD,Treated N,Control Mean,Control SD,Control N
+Log Revenue,12.725,2.958,1692,11.222,2.316,50362
+Log Total Assets,12.518,3.271,1982,11.336,2.314,58028
+Net ROA,0.006,0.756,1933,0.054,0.617,55924
+Gross Margin,1.854,0.618,1643,1.881,0.621,48529
+Operating Margin,-0.139,1.140,1692,-0.052,0.932,50362
+Financial Costs / Assets,0.017,0.121,1891,0.010,0.110,54302
+Leverage,0.871,2.121,1456,0.866,1.734,35904
+Equity / Assets,0.287,0.682,1970,0.281,0.617,57513
+Cash / ST Liabilities,2.153,8.283,1925,1.431,6.461,55208
+Fixed Assets / Total Assets,0.195,0.253,1596,0.200,0.263,43056

@@ -1,0 +1,17 @@
+# Data files (too large / available from source)
+*.parquet
+*.jsonl
+*.npy
+*.zip
+rfsd_data/
+rfsd_recon_output/
+
+# Build artifacts
+__pycache__/
+*.pyc
+.tmp/
+.vscode/
+
+# Compiled manuscript (regenerable)
+manuscript.docx
+manuscript.pdf

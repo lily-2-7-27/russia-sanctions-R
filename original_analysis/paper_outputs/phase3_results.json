@@ -1,0 +1,97 @@
+{
+  "anatomy_pooled": {
+    "log_revenue": {
+      "western_x_post": 0.2603848544097294,
+      "western_x_post_se": 0.03955717341253953,
+      "western_x_post_pval": 4.6678882981154857e-11,
+      "western_trend": 0.032595401979944635,
+      "nobs": 330814
+    },
+    "gross_margin": {
+      "western_x_post": -0.024629483026969,
+      "western_x_post_se": 0.019029057651658476,
+      "western_x_post_pval": 0.1955642731417384,
+      "western_trend": -0.004356500875345973,
+      "nobs": 317632
+    },
+    "operating_margin": {
+      "western_x_post": 0.0560390619259009,
+      "western_x_post_se": 0.029248722119454392,
+      "western_x_post_pval": 0.0553767850272342,
+      "western_trend": 0.0007319584739707129,
+      "nobs": 330813
+    },
+    "financial_cost_ratio": {
+      "western_x_post": -0.005143639886793335,
+      "western_x_post_se": 0.005198662122174715,
+      "western_x_post_pval": 0.3224637749552277,
+      "western_trend": 0.0018643823161694128,
+      "nobs": 357005
+    },
+    "pretax_roa": {
+      "western_x_post": 0.02019885365530324,
+      "western_x_post_se": 0.011294405249365367,
+      "western_x_post_pval": 0.07371753890435162,
+      "western_trend": 0.003145061048192043,
+      "nobs": 367296
+    },
+    "tax_wedge": {
+      "western_x_post": 0.008670314841010874,
+      "western_x_post_se": 0.0070856591304032535,
+      "western_x_post_pval": 0.2210929945582314,
+      "western_trend": -0.007775532137546146,
+      "nobs": 264868
+    },
+    "roa": {
+      "western_x_post": 0.057832122459788894,
+      "western_x_post_se": 0.026121541464373305,
+      "western_x_post_pval": 0.026835174521258498,
+      "western_trend": -0.0007511976167239191,
+      "nobs": 368060
+    },
+    "leverage": {
+      "western_x_post": -0.06590041562770456,
+      "western_x_post_se": 0.06058770740826056,
+      "western_x_post_pval": 0.276739825256628,
+      "western_trend": 0.003466354817891303,
+      "nobs": 231165
+    },
+    "equity_ratio": {
+      "western_x_post": -0.0048760893021316505,
+      "western_x_post_se": 0.01497125943643029,
+      "western_x_post_pval": 0.744655014601276,
+      "western_trend": -0.004760428997192778,
+      "nobs": 378458
+    },
+    "liquidity_ratio": {
+      "western_x_post": -0.008039372073659276,
+      "western_x_post_se": 0.21751298149502651,
+      "western_x_post_pval": 0.9705166882343479,
+      "western_trend": 0.0019870836866915194,
+      "nobs": 362454
+    },
+    "fixed_asset_intensity": {
+      "western_x_post": -0.00370985602022697,
+      "western_x_post_se": 0.0046671659316785425,
+      "western_x_post_pval": 0.4266849014864671,
+      "western_trend": 0.001992114754373056,
+      "nobs": 283164
+    },
+    "log_assets": {
+      "western_x_post": 0.5708807379250476,
+      "western_x_post_se": 0.0390567367128783,
+      "western_x_post_pval": 0.0,
+      "western_trend": -0.022473685927055224,
+      "nobs": 381774
+    },
+    "log_cash": {
+      "western_x_post": 0.5311593583366585,
+      "western_x_post_se": 0.06477738252256482,
+      "western_x_post_pval": 2.220446049250313e-16,
+      "western_trend": 0.031048645648724702,
+      "nobs": 372060
+    }
+  },
+  "revenue_pooled_coef": 0.2603848544097294,
+  "revenue_pooled_pval": 4.6678882981154857e-11
+}
